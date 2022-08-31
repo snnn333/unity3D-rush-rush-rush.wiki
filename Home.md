@@ -1,1 +1,1 @@
-Welcome to the csci-526-rush wiki!
+### [Development Process](https://github.com/snnn333/csci-526-rush/wiki/Development-Process)
